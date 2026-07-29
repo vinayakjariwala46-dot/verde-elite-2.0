@@ -1,0 +1,4 @@
+<Route path="/" ... />
+<Route path="/shop" ... />
+<Route path="/brands/:brandSlug" ... />
+...
